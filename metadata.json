@@ -1,0 +1,6 @@
+{
+  "name": "Ajay Kafle Developer Platform",
+  "description": "A elegant premium full-stack SaaS platform for developer Ajay Kafle, featuring an interactive portfolio, client dashboard, project portal, courses, and an integrated Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
